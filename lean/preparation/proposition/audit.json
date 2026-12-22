@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "At eight the seven Fourier characters still force dependence. At ten the independent construction uses all ten available symmetric exponent sums.",
+      "clause": "counts",
+      "conclusion": "One family has dependent symmetric products and the other has independent symmetric products at the very same count.",
+      "definitions": "The Hermitian products of the nonzero four-vectors sum to the identity. The symmetric products use an ordinary transpose rather than conjugate transpose.",
+      "dependencies": "Orthogonality of Fourier characters normalizes the dependent frame. A generalized Vandermonde minor and an inverse positive square root normalize the independent frame.",
+      "hypotheses": "For each candidate frame every four distinct columns span the four-dimensional complex space.",
+      "nonvacuity": "Rows with exponents zero through three of a normalized Fourier matrix give a concrete every-four spanning measurement for all three counts.",
+      "quantifiers": "Every count of eight, nine or ten is fixed first. Inside that quantifier the two rank-one measurements are chosen independently.",
+      "scope_and_credit": "The fixed source distinguishes counts eight through ten from the uniform seven-outcome result in the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eight the seven Fourier characters still force dependence. At ten the independent construction uses all ten available symmetric exponent sums.",
+      "clause": "measurement",
+      "conclusion": "One family has dependent symmetric products and the other has independent symmetric products at the very same count.",
+      "definitions": "The Hermitian products of the nonzero four-vectors sum to the identity. The symmetric products use an ordinary transpose rather than conjugate transpose.",
+      "dependencies": "Orthogonality of Fourier characters normalizes the dependent frame. A generalized Vandermonde minor and an inverse positive square root normalize the independent frame.",
+      "hypotheses": "For each candidate frame every four distinct columns span the four-dimensional complex space.",
+      "nonvacuity": "Rows with exponents zero through three of a normalized Fourier matrix give a concrete every-four spanning measurement for all three counts.",
+      "quantifiers": "Every count of eight, nine or ten is fixed first. Inside that quantifier the two rank-one measurements are chosen independently.",
+      "scope_and_credit": "The fixed source distinguishes counts eight through ten from the uniform seven-outcome result in the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eight the seven Fourier characters still force dependence. At ten the independent construction uses all ten available symmetric exponent sums.",
+      "clause": "four",
+      "conclusion": "One family has dependent symmetric products and the other has independent symmetric products at the very same count.",
+      "definitions": "The Hermitian products of the nonzero four-vectors sum to the identity. The symmetric products use an ordinary transpose rather than conjugate transpose.",
+      "dependencies": "Any four Fourier columns have an invertible ordinary Vandermonde determinant. Any four positive-node columns have a generalized Vandermonde determinant with exponents zero, one, three and seven.",
+      "hypotheses": "For each candidate frame every four distinct columns span the four-dimensional complex space.",
+      "nonvacuity": "Rows with exponents zero through three of a normalized Fourier matrix give a concrete every-four spanning measurement for all three counts.",
+      "quantifiers": "Every count of eight, nine or ten is fixed first. Inside that quantifier the two rank-one measurements are chosen independently.",
+      "scope_and_credit": "The fixed source distinguishes counts eight through ten from the uniform seven-outcome result in the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eight the seven Fourier characters still force dependence. At ten the independent construction uses all ten available symmetric exponent sums.",
+      "clause": "dependence",
+      "conclusion": "The Fourier symmetric products are linear combinations of seven character sequences and cannot be linearly independent at eight, nine or ten outcomes.",
+      "definitions": "The Hermitian products of the nonzero four-vectors sum to the identity. The symmetric products use an ordinary transpose rather than conjugate transpose.",
+      "dependencies": "Orthogonality of Fourier characters normalizes the dependent frame. A generalized Vandermonde minor and an inverse positive square root normalize the independent frame.",
+      "hypotheses": "For each candidate frame every four distinct columns span the four-dimensional complex space.",
+      "nonvacuity": "Rows with exponents zero through three of a normalized Fourier matrix give a concrete every-four spanning measurement for all three counts.",
+      "quantifiers": "Every count of eight, nine or ten is fixed first. Inside that quantifier the two rank-one measurements are chosen independently.",
+      "scope_and_credit": "The fixed source distinguishes counts eight through ten from the uniform seven-outcome result in the first assertion of Lemma 1.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At eight the seven Fourier characters still force dependence. At ten the independent construction uses all ten available symmetric exponent sums.",
+      "clause": "independence",
+      "conclusion": "Ten pairwise exponent sums are distinct. At each count a square evaluation minor is nonsingular on distinct positive nodes, and the invertible normalization preserves rank.",
+      "definitions": "The Hermitian products of the nonzero four-vectors sum to the identity. The symmetric products use an ordinary transpose rather than conjugate transpose.",
+      "dependencies": "Orthogonality of Fourier characters normalizes the dependent frame. A generalized Vandermonde minor and an inverse positive square root normalize the independent frame.",
+      "hypotheses": "For each candidate frame every four distinct columns span the four-dimensional complex space.",
+      "nonvacuity": "Rows with exponents zero through three of a normalized Fourier matrix give a concrete every-four spanning measurement for all three counts.",
+      "quantifiers": "Every count of eight, nine or ten is fixed first. Inside that quantifier the two rank-one measurements are chosen independently.",
+      "scope_and_credit": "The fixed source distinguishes counts eight through ten from the uniform seven-outcome result in the first assertion of Lemma 1.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4c642e1442d2f0fe93b7b85891736cf4103c36265fcf13d797e6bc7de58af035",
+  "repository": "lean4human/L4H-20261222-071919-9A27-SymmetricProductIndependenceForEightToTenOutcomes",
+  "reviewer_operation": "site-review-j1MZQRn2mBeyRsUr7fVzV8RfJmNiGqt7mENO5Dmlfkc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The five clauses account for the outcome-count quantifier, the rank-one identity sum, every-four spanning and the two distinct possibilities for symmetric products. These are part of one target for every count in the stated range.",
+  "source_digest": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b",
+  "target_id": "proposition"
+}

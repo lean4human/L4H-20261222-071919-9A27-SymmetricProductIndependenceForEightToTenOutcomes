@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b6a247e118238a995a4b903a270fcd956e98fc846b1e68e1f09c38c2362785e7",
-      "source": {
-        "revision": "d99f8808d295596351342da78f42a218eb0ad74a",
-        "path": "README.md",
-        "sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b",
-        "authors": [
-          "Barnik Bhaumik",
-          "Abhijith S",
-          "Anil Shaji",
-          "Debashis Saha"
-        ],
-        "locator": "Page 21, Appendix D, Lemma 1, second assertion concerning eight to ten outcomes",
-        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state the need for specific checks at each of eight through ten outcomes in Lemma 1. The independent review of the earlier inventory identified both per-count examples and suggested the positive monomial family. Codex developed the exact modular minor certificate, Vandermonde proof, and frame normalization and checked the full two-sided result in Lean. The source’s ten-outcome extremal example is recorded separately."
-      },
       "reading": {
         "en": {
           "statement": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts.",
@@ -38,7 +23,46 @@
           "title": "八至十结果 POVM 的对称外积相关与无关实例",
           "value": "对八、九、十中的每个结果数，均存在两种四维复空间上的秩一 POVM，且各测量的任意四个结果向量都张成整个空间。其中一类测量的对称外积线性无关，另一类线性相关。因此在这三个结果数的每种情形下，都必须针对具体 POVM 检验对称外积的线性无关性。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Each of the three allowed counts separately has a dependent and an independent witness. The preceding point proves the seven-outcome guarantee.",
+        "correspondence": {
+          "conclusion": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts.",
+          "correspondence": "The dependent witness for each count uses the first four powers of a primitive root of unity. The independent witness uses positive monomials of exponents zero, one, three and seven at consecutive powers of two. All 210 four-row minors of the ten-row family are nonzero modulo 101; the distinct symmetric exponent sums give a Vandermonde certificate for each count. Congruence by the inverse square root of the frame operator preserves both spanning and symmetric independence and yields identity-summing effects.",
+          "definitions": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+          "hypotheses": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+          "reviewer": "site-review-j1MZQRn2mBeyRsUr7fVzV8RfJmNiGqt7mENO5Dmlfkc",
+          "scope": "Page 21, Appendix D, Lemma 1, second assertion concerning eight to ten outcomes",
+          "source_statement": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts."
+        },
+        "dependencies": "Mathlib finite matrix and linear independence, primitive roots, modular arithmetic with kernel-checked determinant certificates, Vandermonde matrices, and positive matrix square roots.",
+        "domains": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+        "evidence": {
+          "audit_sha256": "5958e02b809d4eb6f17eab48a72aabdc98f3856c1c7376785269162328972e11",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4c642e1442d2f0fe93b7b85891736cf4103c36265fcf13d797e6bc7de58af035"
+        },
+        "nonvacuity": "The dependent witness for each count uses the first four powers of a primitive root of unity. The independent witness uses positive monomials of exponents zero, one, three and seven at consecutive powers of two. All 210 four-row minors of the ten-row family are nonzero modulo 101; the distinct symmetric exponent sums give a Vandermonde certificate for each count. Congruence by the inverse square root of the frame operator preserves both spanning and symmetric independence and yields identity-summing effects.",
+        "preparer": "site-publication-d99f8808d295596351342da78f42a218eb0ad74a",
+        "reviewer": "site-review-j1MZQRn2mBeyRsUr7fVzV8RfJmNiGqt7mENO5Dmlfkc",
+        "source_sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b",
+        "target_digest": "b6a247e118238a995a4b903a270fcd956e98fc846b1e68e1f09c38c2362785e7"
+      },
+      "source": {
+        "authors": [
+          "Barnik Bhaumik",
+          "Abhijith S",
+          "Anil Shaji",
+          "Debashis Saha"
+        ],
+        "locator": "Page 21, Appendix D, Lemma 1, second assertion concerning eight to ten outcomes",
+        "path": "README.md",
+        "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state the need for specific checks at each of eight through ten outcomes in Lemma 1. The independent review of the earlier inventory identified both per-count examples and suggested the positive monomial family. Codex developed the exact modular minor certificate, Vandermonde proof, and frame normalization and checked the full two-sided result in Lean. The source’s ten-outcome extremal example is recorded separately.",
+        "revision": "d99f8808d295596351342da78f42a218eb0ad74a",
+        "sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b"
+      },
+      "state": "ready",
+      "target_digest": "b6a247e118238a995a4b903a270fcd956e98fc846b1e68e1f09c38c2362785e7"
     }
   }
 }

@@ -1,0 +1,102 @@
+{
+  "clauses": [
+    {
+      "excerpt": "outcomes between 8 and 10",
+      "id": "counts",
+      "lean_fragment": "∀ N : ℕ, 8 ≤ N → N ≤ 10 →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "rank-one POVM",
+      "id": "measurement",
+      "lean_fragment": "rankOneMeasurement v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "every four",
+      "id": "four",
+      "lean_fragment": "everyFourSpan v",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "linear independence must be verified for the specific POVM",
+      "id": "dependence",
+      "lean_fragment": "¬ LinearIndependent ℂ (fun a => symmetricProduct (v a))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "linear independence",
+      "id": "independence",
+      "lean_fragment": "LinearIndependent ℂ (fun a => symmetricProduct (v a))",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-d99f8808d295596351342da78f42a218eb0ad74a",
+  "reading": {
+    "en": {
+      "contribution": "The dependent witness for each count uses the first four powers of a primitive root of unity. The independent witness uses positive monomials of exponents zero, one, three and seven at consecutive powers of two. All 210 four-row minors of the ten-row family are nonzero modulo 101; the distinct symmetric exponent sums give a Vandermonde certificate for each count. Congruence by the inverse square root of the frame operator preserves both spanning and symmetric independence and yields identity-summing effects.",
+      "credit": "Bhaumik, Abhijith, Shaji and Saha state the need for specific checks at each of eight through ten outcomes in Lemma 1. The independent review of the earlier inventory identified both per-count examples and suggested the positive monomial family. Codex developed the exact modular minor certificate, Vandermonde proof, and frame normalization and checked the full two-sided result in Lean. The source’s ten-outcome extremal example is recorded separately.",
+      "motivation": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts.",
+      "statement": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts.",
+      "title": "Both symmetric-product independence outcomes at eight to ten POVM outcomes"
+    },
+    "zh": {
+      "contribution": "相关实例采用单位根的前四个幂。独立实例采用指数零、一、三、七的正单项式向量，模 101 核验全部 210 个四行子式，并借助不同指数和的 Vandermonde 矩阵及可逆框架归一化完成证明。",
+      "credit": "原文四位作者在引理一给出逐测量检验的结论，独立审核提出逐结果数两类实例及正单项式构造的思路，Codex 独立完成精确子式证书、Vandermonde 论证与框架归一化。",
+      "motivation": "对八、九、十中的每个结果数，均存在两种四维复空间上的秩一 POVM，且各测量的任意四个结果向量都张成整个空间。其中一类测量的对称外积线性无关，另一类线性相关。因此在这三个结果数的每种情形下，都必须针对具体 POVM 检验对称外积的线性无关性。",
+      "statement": "对八、九、十中的每个结果数，均存在两种四维复空间上的秩一 POVM，且各测量的任意四个结果向量都张成整个空间。其中一类测量的对称外积线性无关，另一类线性相关。因此在这三个结果数的每种情形下，都必须针对具体 POVM 检验对称外积的线性无关性。",
+      "title": "八至十结果 POVM 的对称外积相关与无关实例"
+    }
+  },
+  "repository": "lean4human/L4H-20261222-071919-9A27-SymmetricProductIndependenceForEightToTenOutcomes",
+  "review_scope": {
+    "boundary_cases": "Each of the three allowed counts separately has a dependent and an independent witness. The preceding point proves the seven-outcome guarantee.",
+    "correspondence": {
+      "conclusion": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts.",
+      "correspondence": "The dependent witness for each count uses the first four powers of a primitive root of unity. The independent witness uses positive monomials of exponents zero, one, three and seven at consecutive powers of two. All 210 four-row minors of the ten-row family are nonzero modulo 101; the distinct symmetric exponent sums give a Vandermonde certificate for each count. Congruence by the inverse square root of the frame operator preserves both spanning and symmetric independence and yields identity-summing effects.",
+      "definitions": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+      "hypotheses": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+      "reviewer": "site-review-j1MZQRn2mBeyRsUr7fVzV8RfJmNiGqt7mENO5Dmlfkc",
+      "scope": "Page 21, Appendix D, Lemma 1, second assertion concerning eight to ten outcomes",
+      "source_statement": "For each outcome count between 8 and 10 inclusive, there are two rank-one POVMs on the four-dimensional complex space such that every four outcome vectors span the space. The symmetric outer products of one POVM are linearly independent, whereas those of the other are linearly dependent. Thus linear independence must be verified for the specific POVM at each of these outcome counts."
+    },
+    "dependencies": "Mathlib finite matrix and linear independence, primitive roots, modular arithmetic with kernel-checked determinant certificates, Vandermonde matrices, and positive matrix square roots.",
+    "domains": "The outcome count is one of eight, nine or ten. All outcome vectors are nonzero and their Hermitian outer products sum to identity on the four-dimensional complex space. Every four distinct outcome vectors span that space.",
+    "nonvacuity": "The dependent witness for each count uses the first four powers of a primitive root of unity. The independent witness uses positive monomials of exponents zero, one, three and seven at consecutive powers of two. All 210 four-row minors of the ten-row family are nonzero modulo 101; the distinct symmetric exponent sums give a Vandermonde certificate for each count. Congruence by the inverse square root of the frame operator preserves both spanning and symmetric independence and yields identity-summing effects.",
+    "preparer": "site-publication-d99f8808d295596351342da78f42a218eb0ad74a",
+    "reviewer": "site-review-j1MZQRn2mBeyRsUr7fVzV8RfJmNiGqt7mENO5Dmlfkc",
+    "source_sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b",
+    "target_digest": "b6a247e118238a995a4b903a270fcd956e98fc846b1e68e1f09c38c2362785e7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Barnik Bhaumik",
+      "Abhijith S",
+      "Anil Shaji",
+      "Debashis Saha"
+    ],
+    "locator": "Page 21, Appendix D, Lemma 1, second assertion concerning eight to ten outcomes",
+    "path": "README.md",
+    "prior_credit": "Bhaumik, Abhijith, Shaji and Saha state the need for specific checks at each of eight through ten outcomes in Lemma 1. The independent review of the earlier inventory identified both per-count examples and suggested the positive monomial family. Codex developed the exact modular minor certificate, Vandermonde proof, and frame normalization and checked the full two-sided result in Lean. The source’s ten-outcome extremal example is recorded separately.",
+    "revision": "d99f8808d295596351342da78f42a218eb0ad74a",
+    "sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b"
+  },
+  "source_digest": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b",
+  "sources": {
+    "README.md": {
+      "sha256": "8d449230b9d2168633ae904bfe19a971c2c0b0ced3655515aec5c3bf8d29729b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\nopen scoped BigOperators\n\ndef rankOneMeasurement {N : ℕ} (v : Fin N → Fin 4 → ℂ) : Prop :=\n  (∀ a, v a ≠ 0) ∧\n  ∀ i j : Fin 4,\n    (∑ a, v a i * star (v a j)) = (if i = j then 1 else 0)\n\ndef everyFourSpan {N : ℕ} (v : Fin N → Fin 4 → ℂ) : Prop :=\n  ∀ s : Finset (Fin N), s.card = 4 →\n    Submodule.span ℂ (v '' (s : Set (Fin N))) = ⊤\n\ndef symmetricProduct (v : Fin 4 → ℂ) : Fin 4 → Fin 4 → ℂ :=\n  fun i j => v i * v j\n\ndef wishpool_target_prop : Prop :=\n  ∀ N : ℕ, 8 ≤ N → N ≤ 10 →\n    (∃ v : Fin N → Fin 4 → ℂ, rankOneMeasurement v ∧ everyFourSpan v ∧\n      ¬ LinearIndependent ℂ (fun a => symmetricProduct (v a))) ∧\n    (∃ v : Fin N → Fin 4 → ℂ, rankOneMeasurement v ∧ everyFourSpan v ∧\n      LinearIndependent ℂ (fun a => symmetricProduct (v a)))\n",
+    "state": "preparing",
+    "target_digest": "b6a247e118238a995a4b903a270fcd956e98fc846b1e68e1f09c38c2362785e7"
+  },
+  "target_id": "proposition"
+}
